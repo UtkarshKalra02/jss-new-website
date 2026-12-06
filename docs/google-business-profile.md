@@ -483,12 +483,16 @@ prompt for it.
 
 ## 5. Categories
 
-**✓ DONE on 6 December 2026.** Submitted and pending Google's review (~10
-minutes). The seven categories now on the listing are:
+**✓ DONE — 6 December 2026, extended 7 December.** The eight categories now on
+the listing are:
 
 `Packaging company` **(primary)** · `Printing shop` · `Offset Printer` ·
 `Commercial printer` · `Packaging Supply Shop` · `Custom label printer` ·
-`Sticker Manufacturer`
+`Sticker Manufacturer` · `Paper bag supplier`
+
+`Paper bag supplier` was added on 7 December after the owner confirmed JSS
+manufactures printed paper carry bags for large retail brands. See the note at
+the foot of this section, which previously said the opposite.
 
 **Still to add: `Manufacturer`.** It could not be selected from the editor's
 autocomplete — typing "Manufacturer" returns a long alphabetical list of
@@ -532,8 +536,10 @@ is worth considerably more than a walk-in asking for photocopies.
    Okhla actually use.
 7. `Sticker Manufacturer` — matches the printed-labels line, and it is a
    high-traffic category in this postcode.
-8. `Digital printing service` — **only if digital printing is genuinely offered.**
-   The website does not claim it. Leave it off if it is not true.
+8. ~~`Digital printing service`~~ — **ruled out. The owner confirmed on
+   7 December 2026 that JSS does not offer digital printing.** Everything runs
+   on the offset presses. Do not add this category, and do not add a digital
+   printing service, however often a competitor listing carries one.
 
 **Every category above was verified to exist** by reading it off a live
 competitor listing within 8 km of the plant, so none of them will fail to save.
@@ -545,11 +551,23 @@ than a guess about what sounds right.
 supplies FMCG brands; it does not manufacture FMCG goods. An inaccurate category
 is a reportable listing edit and it pulls in the wrong enquiries.
 
-**Do not add `Paper bag supplier`, `Screen printer`, `Corporate gift supplier` or
-`Digital printer`** unless those are real capabilities. All four turned up on
-competing listings and all four are tempting; none appears anywhere on the
-website. A category that brings an enquiry JSS cannot fulfil costs more than the
-ranking it buys.
+**`Paper bag supplier` — added 7 December 2026.** This section previously said
+to leave it off because paper bags appear nowhere on the website. That reasoning
+was right about the website and wrong about the business: the owner confirmed
+JSS manufactures printed paper carry bags for large retail brands. Two
+directories had it right before we did — IndiaMART lists "Packaging Box, Paper
+Carry Bag & Mono Carton Box" and TradeIndia lists "Printing & Packaging, Mono
+Corton, Carry Bags" — and Google itself had already attached a `Paper Bags`
+service to the listing from third-party sources. **The absence here is on the
+website, not the listing: there is no carry-bag page, no carry-bag product and
+no carry-bag photograph anywhere in the repository.** That is now the gap to
+close.
+
+**Do not add `Screen printer`, `Corporate gift supplier` or `Digital printer`.**
+All three turned up on competing listings and all three are tempting; none is a
+real capability. A category that brings an enquiry JSS cannot fulfil costs more
+than the ranking it buys. Digital printing in particular is now confirmed as
+*not* offered.
 
 ---
 
@@ -584,6 +602,33 @@ the site. Nothing is claimed that the site does not also claim.
 ---
 
 ## 7. Services
+
+**✓ DONE — 7 December 2026. 22 services across four categories, every one with
+a description.** What is actually on the listing now:
+
+| Category | Services |
+|---|---|
+| `Packaging company` *(primary)* | Monocarton manufacturing · Rigid box manufacturing · Corrugated box manufacturing · Window patch box manufacturing · Printed sleeve manufacturing · Display unit manufacturing · **Paper carry bag manufacturing** · Label printing · Packaging structural design · Cosmetic packaging manufacturing · Pharma packaging manufacturing |
+| `Printing shop` | Design & Print · Paper Bags · Print Paper |
+| `Offset Printer` | Offset printing · Hot foil stamping · Embossing and debossing · Lamination and coating · Die-cutting · Bulk packaging printing |
+| `Paper bag supplier` | Paper carry bag manufacturing · Printed shopping bag manufacturing |
+
+**The three under `Printing shop` are Google's, not ours.** The editor opened on
+a banner reading *"Services were changed based on feedback from Google users or
+other sources"*, listing `Design & Print`, `Paper Bags` and `Print Paper` as
+already published. They were accepted rather than removed — all three are
+accurate, and `Paper Bags` is independent corroboration of the carry-bag line.
+Descriptions were written for them so they carry keywords rather than sitting
+as bare chips.
+
+**Descriptions were written for all 22.** Google shows the first few service
+names as chips and hides the rest behind "More", so the description is where
+the phrase actually gets indexed. Each one repeats its service name in the
+first clause. Limit is 300 characters; the longest used is 193.
+
+**What could not be done:** nothing. Every service saved first time.
+
+---
 
 Add under the matching category. **Order matters** — Google shows the first few
 as chips on the listing and hides the rest behind "More", so the Tier 1 phrases
@@ -634,10 +679,41 @@ the Q&A answers, where they appear once each in a sentence that means something.
 
 ## 8. Products
 
-Products appear as a visual carousel high on the mobile listing and are entirely
-unused today. Each needs a name, a photo, a description and a link. Set every
-price to "no price" — JSS quotes per specification, and a published price would
-be wrong.
+**✓ DONE — 7 December 2026. All seven published, in two collections.** Four were
+live immediately; three show PENDING and clear within 30 minutes.
+
+| Collection | Products |
+|---|---|
+| **Packaging Boxes** | Monocartons · Rigid & Luxury Boxes · Corrugated Boxes · Window Patch Boxes · Display & Counter Boxes |
+| **Sleeves & Labels** | Printed Sleeves · Printed Labels |
+
+**A photo is mandatory.** The plan was to publish the text now and attach
+photos later. Google will not allow it — Publish fails with "Add a product
+photo" and nothing saves. So each product carries the matching photograph
+already on the website (`public/images/products/*.jpg`, and
+`public/images/rigid/hero.jpg` for the rigid line). These are JSS's own
+photographs, already public on jsstheprintzone.com; nothing was sourced from
+stock. Replace any of them from the editor if a better shot exists.
+
+**Every price is blank**, which Google renders as no price. JSS quotes per
+specification and a published figure would be wrong.
+
+**Paper Carry Bags is the missing eighth product.** There is no carry-bag
+photograph in the repository and no page to link it to, so it could not be
+added. It needs a photograph and a `/packaging/paper-carry-bags` page first —
+see §5 and §14.
+
+**One correction worth recording.** The Corrugated Boxes description first went
+up claiming "single, double and triple wall". The website says 3-ply and 5-ply,
+which is single and double wall only; triple wall was invented. It was caught on
+a check against `src/content/products.ts` and rewritten before it had been live
+an hour. Write product copy *from* the content files, not from memory of them.
+
+---
+
+Products appear as a visual carousel high on the mobile listing. Each needs a
+name, a photo, a description and a link. Set every price to "no price" — JSS
+quotes per specification, and a published price would be wrong.
 
 | Product | Link | Description |
 |---|---|---|
@@ -811,12 +887,35 @@ matching page. A four-week rotation:
 
 Lead each post with the keyword, the same way a page's first paragraph does.
 
-### Q&A — seed these eight
+### Q&A — BLOCKED. Google exposes no Q&A module on this listing.
 
-Anyone can ask and anyone can answer, which means an unanswered question is a
-competitor's opportunity. Owners may post questions themselves. Post each from a
-different personal Google account so the feed does not read as eight questions
-from one person, then answer from the business account.
+**Checked on 7 December 2026, signed in as the owner, and it is not there.**
+Four places were tried and none offers a Questions & answers section or an
+"Ask a question" control:
+
+| Where | Result |
+|---|---|
+| Desktop Maps place panel | Overview and Reviews only |
+| Desktop Search knowledge panel (`&ludocid=`) | Overview and Reviews only |
+| Mobile Search knowledge panel | Overview, Photos, Reviews, **Services** — no Q&A |
+| Merchant panel | No Q&A entry anywhere in the card |
+
+A text search of the rendered mobile panel for "question", "Q&A" and "ask a"
+returns nothing. Google enables the Q&A module per category and locale, and it
+is simply off for this one. There is no owner-side switch for it.
+
+**So the eight below are drafted, not posted.** Keep them. If the module
+appears — it can arrive with a category change, and the primary category was
+only just promoted — they are ready to go. They are also directly reusable as
+an FAQ section on the website, where the same answers can be marked up with
+`FAQPage` structured data and will be indexed regardless of what Google does
+with the listing. **That is probably the better home for them anyway.**
+
+When the module does appear: anyone can ask and anyone can answer, which means
+an unanswered question is a competitor's opportunity. Owners may post questions
+themselves. Post each from a different personal Google account so the feed does
+not read as eight questions from one person, then answer from the business
+account.
 
 1. **Do you manufacture custom printed boxes, or only print?**
    We manufacture. Monocartons, rigid boxes, corrugated boxes, sleeves, window
@@ -894,30 +993,35 @@ about difficulty and an untested one about value.
 
 ## 13. Order of work
 
-**First — get access (§0).** Nothing below can be done without it. Optionally
-submit the phone number as a public suggested edit in the meantime.
+**Access is resolved (§0) and the listing work below is largely done.**
 
-**Then, thirty minutes, all inside the profile manager**
-1. Promote `Packaging company` to primary
-2. Add the eight secondary categories from §5, `Manufacturer` first
-3. Paste the description from §6 — the monocarton-led one
-4. Fix the name capitalisation, and add nothing else to the name
-5. Add the phone number, `+91 98917 58552` (§3)
-6. Reply to all six reviews
+**Done — 6 and 7 December 2026**
+1. ✓ Promoted `Packaging company` to primary
+2. ✓ Added seven secondary categories (§5) — **except `Manufacturer`**
+3. ✓ Replaced the description with the monocarton-led one (§6)
+4. ✓ Added the phone number, `+91 98912 58552` (§3)
+5. ✓ Added 22 services with descriptions, across four categories (§7)
+6. ✓ Added all 7 products in two collections, with photographs (§8)
+7. ✓ Added `Paper bag supplier` and its two services
 
-**This week**
-7. Add the services from §7, the three monocarton and packaging ones first
-8. Add the 7 products
-9. Shoot and upload the first 15 photos, press floor first
-10. Set the logo and the cover
-11. Seed the 8 Q&As
-12. Send the first review requests
+**Still open, in order of value**
+8. **Reply to all six reviews**, the unanswered 1★ first (§10) — the largest
+   remaining item, and the only one that moves the rating signal
+9. **Add `Manufacturer` by hand** (§5) — one minute, and it is the category the
+   monocarton winners hold
+10. Shoot and upload the first 15 photos, press floor first; set the cover to the
+    press floor rather than the logo (§9)
+11. Send the first review requests
+12. Fix magicpin, then the other four directories (§14)
+13. Add a paper carry bag page to the website, then the eighth product (§14)
+14. ~~Seed the 8 Q&As~~ — **not possible.** Google exposes no Q&A module on
+    this listing (§11). Reuse the eight as a website FAQ instead.
 
 **Ongoing**
-13. One post a week, each opening with a Tier 1 or Tier 2 phrase
-14. Three review requests a week, naming the format in each (§10)
-15. Two or three new photos a month
-16. Reply to every new review within 48 hours
+15. One post a week, each opening with a Tier 1 or Tier 2 phrase
+16. Three review requests a week, naming the format in each (§10)
+17. Two or three new photos a month
+18. Reply to every new review within 48 hours
 
 **Expect movement in two to four weeks, not days.** Category and description
 changes are re-crawled fairly quickly; review volume and photo history accumulate
@@ -944,16 +1048,26 @@ it would cost the monocarton position that is sitting there unclaimed.
   |---|---|---|
   | **magicpin** | "JSS the print zone, **Pacific Mall, Jasola**", filed under **Photo-Studio** | Wrong address and wrong category. The worst of the five — a second address in the same city splits the local signal. |
   | **JustDial** | 4.2 (6), "Established in the year **2000**", category **"Paper Coaster Distributors"** | Category is nonsense; founding year conflicts with TradeIndia. |
-  | **TradeIndia** | "Registered in **2012**" | Conflicts with JustDial's 2000 and with the site's "20+ years". |
-  | **IndiaMART** | "Mono Carton Packaging Box", **3.0 (1 review)** | A 3.0 rating visible in Google's own results, next to the 4.2. |
+  | **TradeIndia** | "Registered in **2012**", "Printing & Packaging, Mono Corton, Carry Bags" | Conflicts with JustDial's 2000 and with the site's "20+ years". Carry bags are real — see §5. |
+  | **IndiaMART** | "Mono Carton Packaging Box", **3.0 (1 review)**; About Us says "Established in year **2005**" | A 3.0 rating visible in Google's own results, next to the 4.2. And a **third** founding year. |
   | **LinkedIn** | 10+ followers, Okhla Industrial Area Phase-2 | Broadly correct; thin. |
 
   **Fix magicpin first.** A listing at a different address in the same city is
   the one error here that can suppress the main profile outright. Then make the
-  name, address and phone identical across all five — `+91 98917 58552` in that
-  exact format — and settle the founding year: the site says "20+ years", which
-  fits 2000 and not 2012, so confirm which is right and make all five agree.
-  Pick up the single IndiaMART review while you are there.
+  name, address and phone identical across all five — in whichever format §3
+  settles on — and settle the founding year. There are now **three** claims:
+  JustDial says 2000, IndiaMART says 2005, TradeIndia says 2012, and the site
+  says "20+ years", which fits 2000 or 2005 but not 2012. Google's own AI
+  Overview of the business has already picked up **2005** and states it as fact,
+  so that is the version buyers are being shown. Confirm the real year and make
+  all five agree. Pick up the single IndiaMART review while you are there.
+- **Add a paper carry bag page to the website.** Confirmed capability, two
+  directories already selling it, a Google service and a Google category now
+  pointing at it, and nothing on jsstheprintzone.com to land the click on. It
+  needs a `/packaging/paper-carry-bags` entry in `src/content/products.ts`, a
+  photograph of real JSS bags, and then the eighth Business Profile product.
+  This is currently the largest gap between what the business does and what the
+  website says it does.
 - **Website side** — the association signals between the site and this listing
   (coordinates, opening hours, the Place ID link) are implemented in
   `src/content/company.ts` and `src/lib/seo.ts`. The opening hours and
