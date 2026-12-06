@@ -11,9 +11,92 @@ and printing searches in Okhla / South Delhi / Delhi NCR.
 - **CID:** `5883774846576172352`
 - **Direct link:** https://maps.google.com/?cid=5883774846576172352
 - **Coordinates:** 28.5349806, 77.281214 · Plus code `G7MJ+XF`
-- **Owner-verified:** yes — the listing is already claimed ("JSS the print zone (Owner)").
-  **No postcard or phone verification is needed.** Everything below can be
-  edited today from the Google Business Profile manager.
+- **Access: BLOCKED — read this before attempting anything else.**
+
+  An earlier draft of this document said the listing was owner-verified and that
+  everything below could be edited immediately. **That was wrong.** It was
+  inferred from Maps metadata showing a business contributor profile named
+  "JSS the print zone (Owner)", which indicates the listing is claimed by *some*
+  Google account — not that it is claimed by ours.
+
+  Checked directly on 6 December 2026, signed in as
+  `amitkalra@jsstheprintzone.com`:
+
+  - Business Profile Manager → Businesses lists **no businesses at all**.
+  - The Google knowledge panel for the business offers **"Own this business?"**,
+    "Suggest an edit" and "Add place's phone number" — and shows no
+    "Your business" or Performance link.
+
+  Those are the prompts Google shows an account that does **not** manage a
+  listing. So `amitkalra@jsstheprintzone.com` cannot edit this profile, and
+  every instruction in §3 and §5–§11 is blocked until access is obtained.
+
+  **Resolve this first — see §0 below.** Nothing else in this document can be
+  actioned until it is done.
+
+---
+
+## 0. Getting access — the blocker
+
+Everything else in this document is written and ready, and none of it can be
+applied until an account that can edit the listing exists.
+
+### Which situation is this?
+
+Two possibilities, and they need different actions. Google's claim flow
+distinguishes them on its first screen, which is why the first step is simply to
+start it and read what it says.
+
+**A — the listing is claimed by another Google account.** This is the more
+likely of the two. A business contributor profile exists for it, which generally
+means someone claimed it: plausibly an old personal Gmail account, a former
+employee, or whoever built the previous WordPress site. In this case Google will
+say the listing is already claimed and offer **Request access**, showing a masked
+version of the current manager's email — that masked address is usually enough to
+recognise whose it is.
+
+If it is an account in the family's control, sign in to it and add
+`amitkalra@jsstheprintzone.com` as an **Owner** under Business Profile settings →
+People and access. That is instant and avoids every complication below.
+
+If nobody recognises it, submit the access request. The current manager has
+**seven days** to respond; if they do not, ownership transfers automatically.
+
+**B — the listing is genuinely unclaimed.** Then claim it. Google will require
+verification at the Okhla Phase-II address: video, postcard or phone, depending
+on what it offers for this category. **Video verification is usually the fastest
+option** — a single recorded walk-through showing the signage, the premises and
+the equipment, which for a working press floor is straightforward and can be done
+on a phone in ten minutes. Postcards to Indian industrial addresses are slow and
+frequently go astray.
+
+### How to start
+
+Signed in as `amitkalra@jsstheprintzone.com`, search the business on Google, open
+the knowledge panel and click **"Own this business?"** Read the first screen
+before going further: it tells you whether this is situation A or B.
+
+### Do not create a second listing
+
+If the claim flow is confusing, the tempting move is to add the business fresh
+from Business Profile Manager. **Do not.** It creates a duplicate listing at the
+same address, and Google resolves duplicates by suppressing one or both — which
+would cost the six reviews, the twenty years of address history, and the #1
+position on "window patch box manufacturer" documented in §4. Work only through
+the existing listing.
+
+### The interim option, and why it is second best
+
+Google offers **"Add place's phone number"** on the panel to anyone, signed in or
+not. It submits the number as a public suggested edit, which Google reviews and
+may apply within a few days.
+
+That is available right now without any access at all, and it would put a call
+button on the listing sooner than the claim route. It is second best because the
+edit may be rejected, there is no control over the result, and it does nothing
+about the categories, description, services, products or photos — which is where
+the ranking actually comes from. Use it as a stopgap alongside the claim, not
+instead of it.
 
 ---
 
@@ -123,9 +206,10 @@ number, and the number is already public on WhatsApp Business.
 
 ### How to add it
 
-1. Open https://business.google.com and sign in as the profile owner
-   (`amitkalra@jsstheprintzone.com` — the listing is owner-verified under that
-   account, so nothing needs re-verifying).
+**Blocked until §0 is resolved** — `amitkalra@jsstheprintzone.com` does not
+currently manage the listing. Once it does:
+
+1. Open https://business.google.com signed in as the managing account.
 2. Select **JSS The Print Zone**.
 3. **Edit profile** → **Contact** → **Phone**.
 4. Enter `+91 98917 58552` as the primary phone.
@@ -677,7 +761,10 @@ about difficulty and an untested one about value.
 
 ## 13. Order of work
 
-**Today — thirty minutes, all inside the profile manager**
+**First — get access (§0).** Nothing below can be done without it. Optionally
+submit the phone number as a public suggested edit in the meantime.
+
+**Then, thirty minutes, all inside the profile manager**
 1. Promote `Packaging company` to primary
 2. Add the eight secondary categories from §5, `Manufacturer` first
 3. Paste the description from §6 — the monocarton-led one
