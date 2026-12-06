@@ -42,6 +42,49 @@ export const company = {
   instagram: "https://www.instagram.com/jss_the_print_zone/",
 
   /**
+   * The company's Google Business Profile, as it exists live.
+   *
+   * These identifiers are what tie this website to that listing. A buyer who
+   * finds the listing in the map block and a buyer who finds the website are
+   * the same buyer, and Google only treats them as one business if the two
+   * agree on the facts below — which is why the coordinates and hours here were
+   * read off the listing rather than guessed.
+   *
+   * `placeId` is the stable identifier; the CID is the older numeric form and
+   * is kept because some Google surfaces still only accept it. Neither changes
+   * if the listing is renamed, so both are safe to hard-code.
+   *
+   * If the hours or the pin move on the listing, change them here too. Two
+   * sources disagreeing is worse than one being slightly stale.
+   *
+   * Audited 5 December 2026. Full optimisation plan: docs/google-business-profile.md
+   */
+  googleBusinessProfile: {
+    placeId: "ChIJ1RtLlf3hDDkRQB2NpAxep1E",
+    cid: "5883774846576172352",
+  },
+
+  /**
+   * The plant's pin, taken from the Google Business Profile so the two match
+   * exactly. Used for LocalBusiness `geo`, which is how a search engine places
+   * the business for "near me" queries rather than inferring it from the
+   * address string.
+   */
+  geo: { latitude: 28.5349806, longitude: 77.281214 },
+
+  /**
+   * Opening hours, as published on the Google Business Profile: Monday to
+   * Saturday, 09:00–18:00, closed Sunday. Emitted as structured data so the
+   * site and the listing cannot contradict each other — a buyer who sees
+   * different hours in two places trusts neither.
+   */
+  openingHours: {
+    days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    opens: "09:00",
+    closes: "18:00",
+  },
+
+  /**
    * Top management, as confirmed by the owner.
    *
    * The `responsibility` lines deliberately describe the business rather than

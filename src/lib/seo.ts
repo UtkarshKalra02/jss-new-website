@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { company, siteUrl } from "@/content/company";
+import { googleListingHref } from "@/lib/contact";
 
 export function pageMeta({
   title,
@@ -73,7 +74,39 @@ export function organizationSchema() {
       { "@type": "City", name: "Faridabad" },
       { "@type": "Country", name: "India" },
     ],
-    sameAs: [company.instagram],
+    /**
+     * The exact pin from the Business Profile, so the two agree. Without this a
+     * search engine has to geocode the address string, and "DSIDC Sheds,
+     * Scheme-1, Okhla Phase-II" geocodes to the estate rather than the unit —
+     * which is the difference between appearing and not appearing in a "near
+     * me" search run from a few streets away.
+     */
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: company.geo.latitude,
+      longitude: company.geo.longitude,
+    },
+    /**
+     * Opening hours, matching the Business Profile exactly. Sunday is simply
+     * absent rather than marked closed, which is how schema.org expresses it.
+     */
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: company.openingHours.days.map((d) => `https://schema.org/${d}`),
+        opens: company.openingHours.opens,
+        closes: company.openingHours.closes,
+      },
+    ],
+    /**
+     * `hasMap` and the listing URL in `sameAs` are the two explicit statements
+     * that this website and that Google Business Profile are one business.
+     * Reviews, photos and category signals on the listing then accrue to the
+     * same entity as the pages, instead of the two being read as a website and
+     * an unrelated map pin that happen to share an address.
+     */
+    hasMap: googleListingHref,
+    sameAs: [company.instagram, googleListingHref],
     hasCredential: company.certifications.map((c) => c.name),
     /**
      * Named directors, tied to this Organization by being nested inside it.
