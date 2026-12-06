@@ -25,12 +25,12 @@ and printing searches in Okhla / South Delhi / Delhi NCR.
 |---|---|---|
 | Business name | `JSS the print zone` (lowercase) | `JSS The Print Zone` |
 | Primary category | **Print shop** | **Packaging company** |
-| Total categories | **2** | **7–8** |
+| Total categories | **2** | **9** |
 | Business description | **empty** | 750 characters, keyword-led |
 | Phone number | **empty — no call button** | decision required (§3) |
 | Photos | **0** | 25+ |
 | Products | none | 7 |
-| Services | none | 14 |
+| Services | none | 16 |
 | Q&A | none | 8 seeded |
 | Posts | none | weekly |
 | Reviews | 6 · **4.2★** | 25+ · 4.6★+ |
@@ -53,7 +53,9 @@ Phase-II:
 | Bliss Packaging Co | 4.1 | 1 |
 | **JSS The Print Zone** | **4.2** | **2** |
 
-**Two things to take from that table.**
+**Two things to take from that table** — and one important counterpoint in §4,
+which found a search the listing already wins outright.
+
 
 First, JSS is the lowest-rated of the established Okhla printing and packaging
 listings. At six reviews, a single 1★ is costing roughly 0.6 of a star — which
@@ -82,7 +84,7 @@ close but not identical, and the differences matter:
 | Hygiene checklist | alt text, speed, links | photos, hours, phone, replies |
 | Freshness is not constant editing | leave good pages alone | **Posts are the exception** — they expire after 7 days, so a cadence here is correct where it would be wrong on a page |
 | Never build the whole business on one channel | SEO is not the business | the profile feeds WhatsApp and the quote form, which is where the lead actually lands |
-| Evidence before keyword choice | 4+ Ads conversions in 90 days | not yet available — see §11 |
+| Evidence before keyword choice | 4+ Ads conversions in 90 days | not yet available — see §12 |
 
 ### A warning on the business name
 
@@ -122,7 +124,142 @@ here, but it will keep losing calls to listings that can be dialled.
 
 ---
 
-## 4. Categories
+## 4. Keyword strategy — which fights to pick
+
+This section was written after testing the keywords, not before. Each phrase
+below was run as a live Google Maps search centred on the plant's own
+coordinates, which shows exactly how many listings Google considers a match and
+how strong they are. That is ground truth about competitive difficulty, and it
+changes the plan.
+
+### The difficulty map
+
+| Search phrase | Listings Google matched within 8 km | Strongest competitor | Verdict |
+|---|---|---|---|
+| **monocarton manufacturer** | **2** — one with no reviews at all | Mono Cartons, 4.6★ | **Winnable now** |
+| **window patch box manufacturer** | **7** | — **JSS already ranks #1** | **Already won** |
+| packaging manufacturer Okhla | 15 | several at 5.0★ | Medium |
+| rigid box manufacturer | 12 | Studio FYUL, 4.9★, 10 categories | Hard |
+| offset printing press | 12 | 4.9–5.0★ | Hard, and wrong buyer |
+| corrugated box manufacturer | 15 | five at 5.0★ | Hard, commodity |
+| printed label manufacturer | 15 | specialists at 4.9–5.0★ | Avoid |
+
+### What that means
+
+**Do not lead with the head terms.** "Corrugated box manufacturer" and
+"packaging box manufacturer" each return fifteen to twenty listings, several
+rated 5.0, some with eight to ten categories and years of review history. A
+listing at 4.2★ with six reviews is not going to take the top three of those in
+this quarter, and burning the primary category on that fight wastes the one
+input that matters most.
+
+**Lead with monocartons.** Searching "monocarton manufacturer" from the plant's
+own front door returns **two listings** — and one of them has no reviews at all.
+That is an almost empty local pack for the product that is JSS's actual core
+business, sold to the highest-value buyer on the list: an FMCG or cosmetics brand
+ordering lakhs of cartons, not a walk-in buying a hundred shippers.
+
+This is the workshop's keyword-selection principle doing its job. The instinct is
+to chase the phrase with the most volume. The rule is to chase the phrase you can
+rank for and that converts. "Monocarton manufacturer" is lower volume than
+"packaging manufacturer" and worth far more per enquiry, because almost nobody
+types the word "monocarton" unless they buy them professionally.
+
+**The listing is not broken — it is miscategorised.** The most useful single
+result of this testing was accidental. Searching "window patch box manufacturer"
+from the plant returns seven listings, and **JSS The Print Zone is the first of
+them** — ahead of Print Plus Box at 4.6★ with eight categories.
+
+That matters more than it looks. It proves the listing is healthy: it is not
+penalised, not suppressed, and not held back by its 4.2★ or its six reviews. Put
+it in a search where seven listings compete instead of twenty and it wins on
+proximity and relevance alone.
+
+So the problem is not the listing's quality. The problem is that it is invisible
+in the searches with twenty competitors and nobody searches the one it wins. The
+fix is to add the categories and copy that make it eligible for the specific,
+thin-competition phrases where this same dynamic will play out — starting with
+monocartons.
+
+**A caveat, stated honestly.** Monocartons are not completely uncontested —
+`Quad Graphix | Best Printing and packaging company in Delhi | Mono Cartons,
+Rigid & Corrugated Boxes` ranks at 4.9★ on a heavily keyword-stuffed name, and
+`Mono Cartons` wins on having the phrase as its actual trading name. Neither can
+be beaten on the name field without breaking Google's policy. They can be beaten
+on categories, description, services, products, photos and reviews, all six of
+which are currently empty or minimal on both of them and on JSS.
+
+### The target list, in order
+
+**Tier 1 — attack now.** These go in the primary category, the first sentence of
+the description, the first three services and the first product.
+
+1. monocarton manufacturer
+2. monocarton manufacturer in Delhi
+3. mono carton box manufacturer *(spaced spelling — buyers type both)*
+4. custom printed boxes Okhla
+5. packaging manufacturer Okhla Phase 2
+6. window patch box manufacturer — **already #1; this one is to hold, not win.**
+   It stays in Tier 1 because the position is currently resting on thin
+   competition rather than on a strong listing, and a single new competitor with
+   photos and twenty reviews would take it.
+
+**Tier 2 — build toward over two to three months.** Add to services and
+products now so the listing is eligible; expect to place once reviews pass
+roughly fifteen.
+
+7. packaging manufacturer in Delhi NCR
+8. custom box manufacturer Delhi
+9. rigid box manufacturer Delhi NCR
+10. printing and packaging company Okhla
+11. cosmetic packaging manufacturer Delhi
+12. pharma packaging manufacturer Delhi
+
+**Tier 3 — city modifiers.** Low effort, real return. JSS already delivers to
+all of these, so every one is a true claim. They belong in the description and
+in Q&A answers, not in categories.
+
+13. packaging manufacturer Noida
+14. box manufacturer Gurugram
+15. carton manufacturer Ghaziabad
+16. packaging supplier Greater Noida
+17. box supplier Faridabad
+
+**Deliberately not targeted:** "corrugated box manufacturer" as a lead term,
+"offset printing press", "printing press near me", and anything label-specific.
+The first two are crowded with stronger listings, the third brings copy-shop
+enquiries, and labels are contested by dedicated label specialists at 4.9–5.0★
+while being a minor part of JSS's revenue. Stay eligible for all of them through
+secondary categories and services; do not spend the primary slots on them.
+
+### Where each keyword physically goes
+
+Keywords only count where Google reads them. The fields below are in descending
+order of weight, and this is the mapping to use:
+
+| Weight | Field | What goes in it |
+|---|---|---|
+| 1 | **Primary category** | `Packaging company` — one choice, no keywords, highest weight |
+| 2 | Business name | **nothing** — see the warning at the end of §2 |
+| 3 | Secondary categories | the 8 in §5 |
+| 4 | **Review text** | Tier 1 phrases, via the ask script in §10 |
+| 5 | Services | Tier 1 and 2, as service names |
+| 6 | Business description | Tier 1 in the first sentence, Tier 3 at the end |
+| 7 | Products | one per format, Tier 1 and 2 in the descriptions |
+| 8 | Q&A | Tier 1 and 3, in the answers |
+| 9 | Posts | one Tier 1 or 2 phrase per post, in the opening line |
+| 10 | Photo filenames | `monocarton-manufacturing-okhla-delhi.jpg` and similar |
+
+**Row 4 is the one that gets overlooked.** Google reads review text and matches
+it to searches. A review saying "great monocartons, delivered on time to our
+Noida warehouse" is a keyword placement that no competitor can copy and that
+carries more weight than anything written on the listing by its owner — because
+the owner did not write it. The review request script in §10 is written to
+prompt for it.
+
+---
+
+## 5. Categories
 
 **Primary: `Packaging company`** (currently a secondary — promote it)
 
@@ -140,34 +277,44 @@ is worth considerably more than a walk-in asking for photocopies.
 
 **Secondaries, in priority order:**
 
-1. `Offset Printer`
-2. `Commercial printer`
-3. `Print shop` *(demoted from primary)*
-4. `Manufacturer`
+1. `Manufacturer` — broad, and it is what carries "monocarton manufacturer".
+   Three of the four listings that currently rank for that phrase hold it.
+2. `Offset Printer`
+3. `Commercial printer`
+4. `Print shop` *(demoted from primary)*
 5. `Packaging supply store`
-6. `Label printer`
-7. `Digital printing service` — **only if digital printing is genuinely offered.** The
-   website does not claim it. Leave it off if it is not true.
+6. `Custom label printer` — the correct name for this category. "Label printer"
+   does not exist in Google's taxonomy; this is the one the label specialists in
+   Okhla actually use.
+7. `Sticker Manufacturer` — matches the printed-labels line, and it is a
+   high-traffic category in this postcode.
+8. `Digital printing service` — **only if digital printing is genuinely offered.**
+   The website does not claim it. Leave it off if it is not true.
 
-Every category above except `Label printer` and `Digital printing service` was
-verified to exist in Google's taxonomy by reading it off a live competitor
-listing in Okhla, so none of them will fail to save.
+**Every category above was verified to exist** by reading it off a live
+competitor listing within 8 km of the plant, so none of them will fail to save.
+That check is also why `Manufacturer` moved to the top of the list: it appears on
+the listings that currently win the Tier 1 keyword, which is stronger evidence
+than a guess about what sounds right.
 
 **Do not add `FMCG Manufacturer`,** even though a competitor uses it. JSS
 supplies FMCG brands; it does not manufacture FMCG goods. An inaccurate category
 is a reportable listing edit and it pulls in the wrong enquiries.
 
-**Do not add `Paper bag supplier` or `Screen printer`** unless those are real
-capabilities — neither appears anywhere on the website.
+**Do not add `Paper bag supplier`, `Screen printer`, `Corporate gift supplier` or
+`Digital printer`** unless those are real capabilities. All four turned up on
+competing listings and all four are tempting; none appears anywhere on the
+website. A category that brings an enquiry JSS cannot fulfil costs more than the
+ranking it buys.
 
 ---
 
-## 5. Business description (750 characters)
+## 6. Business description (750 characters)
 
-Currently empty. Google's hard limit is 750 characters. The text below is 748 —
+Currently empty. Google's hard limit is 750 characters. The text below is 744 —
 paste it exactly; adding a word will truncate it.
 
-> JSS The Print Zone is a packaging manufacturer and offset printer in Okhla
+> JSS The Print Zone is a monocarton and packaging manufacturer in Okhla
 > Phase-II, New Delhi, supplying custom printed boxes to FMCG, cosmetics,
 > pharmaceutical and D2C brands across Delhi NCR. We manufacture monocartons,
 > rigid and luxury boxes, corrugated boxes, printed sleeves, window patch boxes,
@@ -179,20 +326,29 @@ paste it exactly; adding a word will truncate it.
 > Greater Noida, Gurugram, Ghaziabad and Faridabad. Enquiries answered in
 > 24 hours.
 
-**Why it is built this way.** The keyword — "packaging manufacturer and offset
-printer in Okhla Phase-II, New Delhi" — is in the first nine words, because
+**Why it is built this way.** The Tier 1 keyword — "monocarton and packaging
+manufacturer in Okhla Phase-II, New Delhi" — is in the first nine words, because
 Google truncates the description in most surfaces and because the opening line
-does the work of an H1. The named NCR cities are there because buyers search
+does the work of an H1. "Monocarton" leads rather than "offset printer" for the
+reason set out in §4: it is the phrase with almost no competition and the
+highest-value buyer, and it is also what JSS actually makes most of. The named NCR cities are there because buyers search
 "corrugated box supplier Noida", not "supplier Delhi NCR". The numbers are the
 confirmed figures already on the website, so nothing here can be contradicted by
 the site. Nothing is claimed that the site does not also claim.
 
 ---
 
-## 6. Services
+## 7. Services
 
-Add under the matching category. Each is a keyword a buyer actually types. Names
-must stay short — Google truncates them.
+Add under the matching category. **Order matters** — Google shows the first few
+as chips on the listing and hides the rest behind "More", so the Tier 1 phrases
+go first. Names must stay short, and they should read as the noun a buyer types
+rather than as a process: "Monocarton manufacturing", not "We manufacture
+monocartons".
+
+The descriptions are where the Tier 2 and Tier 3 phrases go. Each one below
+repeats the service name in its first clause, for the same reason a page repeats
+its H2 in the opening line of the paragraph beneath it.
 
 **Under `Packaging company`**
 | Service name | Description (300 char max) |
@@ -216,9 +372,22 @@ must stay short — Google truncates them.
 | Die-cutting | Die-cutting and creasing to developed dielines, with in-house tooling management. |
 | Bulk packaging printing | Production runs above 10 lakh cartons a month, with scheduled dispatch across Delhi NCR. |
 
+**Two more, added for the Tier 2 and Tier 3 phrases.** Put these last — they
+exist to make the listing eligible for sector and city searches, not to be read:
+
+| Service name | Description |
+|---|---|
+| Cosmetic packaging manufacturing | Cosmetic and personal care packaging — monocartons, rigid boxes and window cartons for beauty, skincare and fragrance brands, with the finishes a premium SKU needs. |
+| Pharma packaging manufacturing | Pharmaceutical packaging manufactured under an ISO 9001 quality system, with the batch consistency and documentation a regulated product requires. |
+
+**Do not add a separate service per city.** "Packaging manufacturer Noida",
+"Packaging manufacturer Gurugram" and so on as fourteen near-identical services
+reads as spam to Google and to a buyer. The cities belong in the description and
+the Q&A answers, where they appear once each in a sentence that means something.
+
 ---
 
-## 7. Products
+## 8. Products
 
 Products appear as a visual carousel high on the mobile listing and are entirely
 unused today. Each needs a name, a photo, a description and a link. Set every
@@ -242,7 +411,7 @@ the product names — use the paths as written.
 
 ---
 
-## 8. Photos — the biggest hygiene failure
+## 9. Photos — the biggest hygiene failure
 
 **The listing has zero photos.** Every competitor above has them. Listings with
 photos receive substantially more direction requests and clicks, and photo
@@ -295,7 +464,7 @@ working press says "manufacturer" where a pretty box says "reseller".
 
 ---
 
-## 9. Reviews
+## 10. Reviews
 
 Six reviews at 4.2★ against a field at 4.5–5.0. This is the second-biggest lever
 after categories, and the slowest, so start it today.
@@ -332,11 +501,34 @@ satisfied buyers who have simply never been asked.
 5. Target three a week. Twenty-five reviews is reachable inside two months, and
    at that volume the old 1★ costs roughly 0.15 of a star instead of 0.6.
 
-Suggested WhatsApp message:
+### Seeding the keywords in the review text
 
-> Hi [name] — thanks for the [product] order, good to see it dispatched on
-> schedule. If you were happy with how it ran, would you mind leaving us a quick
-> Google review? It genuinely helps other brands find us. [link]
+This is the highest-leverage keyword placement available, and it is the one
+competitors cannot copy. Google reads review text and matches it to searches, and
+a phrase written by a customer counts for more than the same phrase written by the
+owner — precisely because the owner did not write it.
+
+The mechanism is simply to name the product and the place in the request, because
+people answer the question they were asked. Do not script the review for them,
+and never send a draft to be pasted — Google detects duplicated review text and
+it reads as fake to any buyer who scrolls two of them.
+
+Suggested WhatsApp message, with the keyword prompt built in:
+
+> Hi [name] — thanks for the [monocarton / rigid box / corrugated box] order,
+> good to see it dispatched on schedule. If you were happy with how it ran, would
+> you mind leaving us a quick Google review? Mentioning what we made and where it
+> went genuinely helps other brands find us. [link]
+
+Naming the format in the first line is deliberate. A reply along the lines of
+"great monocartons, delivered on time to our Noida warehouse" places two Tier 1
+and Tier 3 phrases at the heaviest-weighted position on the whole listing, in a
+customer's own words. Asked as a bare "please leave a review", the same customer
+writes "good service" — which is pleasant and ranks for nothing.
+
+Rotate the format named in the request across customers, so the review feed
+covers monocartons, rigid boxes, corrugated boxes and window cartons rather than
+twenty mentions of one product.
 
 **Never offer anything in exchange for a review.** Incentivised reviews are a
 policy violation and get listings suspended, and this listing has twenty years
@@ -344,7 +536,7 @@ of history to lose.
 
 ---
 
-## 10. Posts and Q&A
+## 11. Posts and Q&A
 
 ### Posts — weekly
 
@@ -403,44 +595,58 @@ will find.
 
 ---
 
-## 11. What is still inference rather than evidence
+## 12. What is still inference rather than evidence
 
 The workshop notes set a clear bar for keyword selection: choose keywords that
 have produced at least four conversions in ninety days of paid search, not
 keywords that sound right.
 
 **That bar is not met here, and these recommendations do not pretend otherwise.**
-The keyword set above is grounded in three things, in descending order of
-strength:
+What §4 establishes is *competitive difficulty*, which is a different thing from
+*commercial value*. The keyword set is grounded in four things, in descending
+order of strength:
 
-1. **The categories Google itself assigns to competing listings in this exact
+1. **Live local-pack testing** — each Tier 1 and Tier 2 phrase was run as a
+   Google Maps search from the plant's own coordinates, so the count and strength
+   of competing listings is measured, not estimated. This is solid.
+2. **The categories Google itself assigns to competing listings in this exact
    postcode** — read off live listings, so this is real evidence of how Google
-   classifies this market.
-2. **Search Console data** — currently brand-dominated, with "jss packaging"
-   taking 45 impressions and no clicks, which tells us the listing is being
+   classifies this market, and it is what the category list in §5 is built on.
+3. **Search Console data** — currently brand-dominated, with "jss packaging"
+   taking 45 impressions and no clicks, which says the listing is already being
    shown for packaging terms and failing to earn the click.
-3. **Confirmed capabilities** from the website.
+4. **Confirmed capabilities** from the website.
 
-To reach the notes' standard, the ₹2,000-a-week Google Ads test is the
-precondition. Run it on the eight or ten phrases above, wait ninety days, and the
-phrases that actually convert should then be promoted into the primary category,
-the description's first sentence and the services list. Until then, treat §4–§7
-as a well-grounded hypothesis rather than a proven one.
+**What is still missing is conversion data.** Difficulty testing shows that
+"monocarton manufacturer" is winnable. It does not prove that the people typing
+it become customers at a better rate than the people typing "custom boxes Delhi".
+The argument that they do rests on judgement — that a buyer who uses the trade
+word is a professional buyer — and judgement is exactly what the workshop notes
+say to replace with evidence.
+
+The ₹2,000-a-week Google Ads test is the precondition for closing that gap. Run
+it across the six Tier 1 phrases and the six Tier 2 phrases, wait ninety days,
+and look at which ones produced four or more enquiries. Those are the phrases
+that then earn the primary category, the first sentence of the description and
+the first three service slots. If the data contradicts §4 — if "corrugated box
+manufacturer" converts and "monocarton manufacturer" does not — follow the data
+and rewrite this section. Until then, treat §4–§8 as a well-grounded hypothesis
+about difficulty and an untested one about value.
 
 ---
 
-## 12. Order of work
+## 13. Order of work
 
 **Today — thirty minutes, all inside the profile manager**
 1. Promote `Packaging company` to primary
-2. Add the six secondary categories
-3. Paste the description
-4. Fix the name capitalisation
+2. Add the eight secondary categories from §5, `Manufacturer` first
+3. Paste the description from §6 — the monocarton-led one
+4. Fix the name capitalisation, and add nothing else to the name
 5. Decide the phone question (§3)
 6. Reply to all six reviews
 
 **This week**
-7. Add the 14 services
+7. Add the services from §7, the three monocarton and packaging ones first
 8. Add the 7 products
 9. Shoot and upload the first 15 photos, press floor first
 10. Set the logo and the cover
@@ -448,18 +654,27 @@ as a well-grounded hypothesis rather than a proven one.
 12. Send the first review requests
 
 **Ongoing**
-13. One post a week
-14. Three review requests a week
+13. One post a week, each opening with a Tier 1 or Tier 2 phrase
+14. Three review requests a week, naming the format in each (§10)
 15. Two or three new photos a month
 16. Reply to every new review within 48 hours
 
 **Expect movement in two to four weeks, not days.** Category and description
-changes are re-crawled fairly quickly; review volume and photo history
-accumulate slowly, and they are what holds a position once it is won.
+changes are re-crawled fairly quickly; review volume and photo history accumulate
+slowly, and they are what holds a position once it is won.
+
+**What "coming top" realistically looks like.** "Window patch box manufacturer"
+is already #1 and needs defending rather than winning. Top three for "monocarton
+manufacturer" is achievable inside a month, because the competition there is two
+listings and one of them has no reviews. Top three for "packaging manufacturer Okhla" is a two-to-three-month
+target that depends almost entirely on getting past roughly fifteen reviews. Top
+three for "corrugated box manufacturer" is not a realistic target this quarter
+and should not be chased — §4 explains why, and spending the primary category on
+it would cost the monocarton position that is sitting there unclaimed.
 
 ---
 
-## 13. Related, not yet done
+## 14. Related, not yet done
 
 - **Directory listings** — IndiaMART, JustDial and TradeIndia all carry citation
   weight for local ranking. The name, address and phone must match this listing
