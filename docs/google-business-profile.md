@@ -11,7 +11,12 @@ and printing searches in Okhla / South Delhi / Delhi NCR.
 - **CID:** `5883774846576172352`
 - **Direct link:** https://maps.google.com/?cid=5883774846576172352
 - **Coordinates:** 28.5349806, 77.281214 · Plus code `G7MJ+XF`
-- **Access: BLOCKED — read this before attempting anything else.**
+- **Access: RESOLVED on 6 December 2026.** `amitkalra@jsstheprintzone.com`
+  now manages the listing — Business Profile Manager shows it as Verified, and
+  the panel confirms "You manage this Business Profile". §0 is kept only as a
+  record of what was wrong and how to avoid the duplicate-listing trap.
+
+- **Previously (and wrongly) reported as blocked:**
 
   An earlier draft of this document said the listing was owner-verified and that
   everything below could be edited immediately. **That was wrong.** It was
@@ -36,10 +41,11 @@ and printing searches in Okhla / South Delhi / Delhi NCR.
 
 ---
 
-## 0. Getting access — the blocker
+## 0. Getting access — RESOLVED, kept as a record
 
-Everything else in this document is written and ready, and none of it can be
-applied until an account that can edit the listing exists.
+**This is now resolved** — the owner account manages the listing and the phone
+number has been added. The section is kept because the duplicate-listing warning
+at the end still applies to anyone working on this profile.
 
 ### Which situation is this?
 
@@ -104,20 +110,72 @@ instead of it.
 
 ### What the listing is missing
 
+**Corrected 6 December 2026 against the live profile manager.** The first
+version of this table was built from scraped Maps data, which turned out to be
+wrong on two counts: it reported the description as empty and the photo list as
+empty, and neither is true. Anything below marked ✓ was read directly out of the
+Business Profile editor while signed in as a manager.
+
 | Field | Current | Should be |
 |---|---|---|
-| Business name | `JSS the print zone` (lowercase) | `JSS The Print Zone` |
-| Primary category | **Print shop** | **Packaging company** |
-| Total categories | **2** | **9** |
-| Business description | **empty** | 750 characters, keyword-led |
-| Phone number | **empty — no call button** | `+91 98917 58552` — approved (§3) |
-| Photos | **0** | 25+ |
+| Business name | `JSS the print zone` (lowercase) ✓ | `JSS The Print Zone` |
+| Primary category | **Printing shop** ✓ *(Google's label; not "Print shop")* | **Packaging company** |
+| Total categories | **2** ✓ | **9** |
+| Business description | **already written** ✓ — see below | replace (§6) |
+| Phone number | **✓ DONE — `+91 98917 58552` submitted 6 Dec, pending review** | — |
+| Photos | **not zero** ✓ — logo, cover and several building shots, plus a 30-second video | 25+, and change the cover (§9) |
 | Products | none | 7 |
 | Services | none | 16 |
 | Q&A | none | 8 seeded |
 | Posts | none | weekly |
-| Reviews | 6 · **4.2★** | 25+ · 4.6★+ |
-| Review replies | the 1★ is unanswered | every review answered |
+| Reviews | 6 · **4.2★** ✓ | 25+ · 4.6★+ |
+| Review replies | the 1★ is unanswered ✓ | every review answered |
+
+Profile strength reads **"Complete info"**, and the panel reports **431 customer
+interactions** — so the listing is getting traffic already, which makes the
+conversion failures (no call button until today, logo as the cover image) more
+costly than they look.
+
+### The description that is already there
+
+Not empty, as first reported. The live text is:
+
+> JSS The Print Zone has been serving businesses across industries from our
+> facility in Okhla Industrial Area, New Delhi. We specialize in commercial
+> offset printing and custom packaging, from monocartons and folding cartons to
+> labels, brochures, catalogs, and corrugated boxes.
+> What sets us apart is our production capability. We run professional Heidelberg
+> presses, which means consistent color accuracy, sharp detail, and reliable
+> turnaround — whether you're ordering 500 units or 500,000. We work with brands
+> across cosmetics, pharma, food & beverage, retail, and electronics — anyone who
+> needs packaging or print that actually looks good and holds up.
+> We handle everything in-house: design support, pre-press, printing, and
+> finishing. No middlemen
+
+This is better than nothing and still worth replacing with §6. It opens with
+"has been serving businesses across industries", which is six words of nothing
+before the first keyword; §6 opens with "monocarton and packaging manufacturer in
+Okhla Phase-II, New Delhi". It also names Heidelberg presses and the
+500-to-500,000 range, which are good concrete details — **check whether both are
+accurate before dropping them**, because they are not currently claimed anywhere
+on the website and the 500-unit floor in particular contradicts nothing but is
+unverified here.
+
+### Google has been editing this listing by itself
+
+Two notices in the editor: **"Your phone number was updated by Google"** and
+**"Your business location was updated by Google."**
+
+The phone one matters. The listing previously held **`098912 58552`** — note that
+this is *not* the company's number: it is `9891**2**58552` against the correct
+`9891**7**58552`, one digit different. Google removed it, which is what it does
+with a number it cannot corroborate or finds unreachable.
+
+That is a warning about the number added today. Google corroborates a listing's
+phone against the business's own website, and this website deliberately never
+renders the number as text. If Google strips `+91 98917 58552` again in a few
+weeks, that is why — and the fix would be the `telephone` schema field discussed
+at the end of §3.
 
 ### The competitive set, same 6 km radius
 
@@ -187,10 +245,13 @@ them and where they carry nearly as much weight.
 
 ---
 
-## 3. The phone number — decided: add it
+## 3. The phone number — DONE
 
-**Add `+91 98917 58552` as the listing's primary phone.** Approved by the owner
-on 6 December 2026.
+**Added.** `+91 98917 58552` was entered as the primary phone on 6 December
+2026 and saved. Google showed "Your edit is pending — usually up to 10 minutes
+to be reviewed", with the number held as `098917 58552`. Confirm it has gone
+live, and see the warning in §1 about Google having stripped a previous number
+from this listing.
 
 The listing currently has no phone number, so it shows no call button. That
 matters more than it looks: call clicks from a Business Profile are a direct
@@ -206,8 +267,7 @@ number, and the number is already public on WhatsApp Business.
 
 ### How to add it
 
-**Blocked until §0 is resolved** — `amitkalra@jsstheprintzone.com` does not
-currently manage the listing. Once it does:
+Kept for reference, and for the other directories:
 
 1. Open https://business.google.com signed in as the managing account.
 2. Select **JSS The Print Zone**.
@@ -535,9 +595,21 @@ the product names — use the paths as written.
 
 ---
 
-## 9. Photos — the biggest hygiene failure
+## 9. Photos — still the biggest hygiene gap
 
-**The listing has zero photos.** Every competitor above has them. Listings with
+**Correction: the listing is not empty of photos.** It has a logo, a cover image
+and several building shots, plus a 30-second video. The earlier "zero photos"
+claim came from scraped data and was wrong.
+
+**What is actually wrong is which photos.** Both the logo *and* the cover are the
+same flat brand mark, and the rest are exterior building shots. There is not one
+photograph of the press floor, the product, or anything being made — so a buyer
+asking "can these people actually manufacture my carton" gets no answer, and the
+cover image in the map block says nothing at all.
+
+So the shoot list below stands in full; treat it as replacing the cover and
+filling an empty interior, not as starting from nothing. Every competitor above
+has real premises photography. Listings with
 photos receive substantially more direction requests and clicks, and photo
 volume correlates with local pack position.
 
@@ -803,9 +875,24 @@ it would cost the monocarton position that is sitting there unclaimed.
 
 ## 14. Related, not yet done
 
-- **Directory listings** — IndiaMART, JustDial and TradeIndia all carry citation
-  weight for local ranking. The name, address and phone must match this listing
-  character for character, or they dilute rather than help.
+- **Directory listings already exist, and they contradict each other.** This was
+  listed as "not yet done"; in fact Google surfaces five of them against this
+  business, and their disagreement is actively working against the listing:
+
+  | Directory | What it says | Problem |
+  |---|---|---|
+  | **magicpin** | "JSS the print zone, **Pacific Mall, Jasola**", filed under **Photo-Studio** | Wrong address and wrong category. The worst of the five — a second address in the same city splits the local signal. |
+  | **JustDial** | 4.2 (6), "Established in the year **2000**", category **"Paper Coaster Distributors"** | Category is nonsense; founding year conflicts with TradeIndia. |
+  | **TradeIndia** | "Registered in **2012**" | Conflicts with JustDial's 2000 and with the site's "20+ years". |
+  | **IndiaMART** | "Mono Carton Packaging Box", **3.0 (1 review)** | A 3.0 rating visible in Google's own results, next to the 4.2. |
+  | **LinkedIn** | 10+ followers, Okhla Industrial Area Phase-2 | Broadly correct; thin. |
+
+  **Fix magicpin first.** A listing at a different address in the same city is
+  the one error here that can suppress the main profile outright. Then make the
+  name, address and phone identical across all five — `+91 98917 58552` in that
+  exact format — and settle the founding year: the site says "20+ years", which
+  fits 2000 and not 2012, so confirm which is right and make all five agree.
+  Pick up the single IndiaMART review while you are there.
 - **Website side** — the association signals between the site and this listing
   (coordinates, opening hours, the Place ID link) are implemented in
   `src/content/company.ts` and `src/lib/seo.ts`. The opening hours and
