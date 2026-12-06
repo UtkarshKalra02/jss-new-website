@@ -27,7 +27,7 @@ and printing searches in Okhla / South Delhi / Delhi NCR.
 | Primary category | **Print shop** | **Packaging company** |
 | Total categories | **2** | **9** |
 | Business description | **empty** | 750 characters, keyword-led |
-| Phone number | **empty — no call button** | decision required (§3) |
+| Phone number | **empty — no call button** | `+91 98917 58552` — approved (§3) |
 | Photos | **0** | 25+ |
 | Products | none | 7 |
 | Services | none | 16 |
@@ -104,23 +104,63 @@ them and where they carry nearly as much weight.
 
 ---
 
-## 3. The phone number — a decision for you
+## 3. The phone number — decided: add it
 
-The listing currently has **no phone number**, so it shows no call button.
+**Add `+91 98917 58552` as the listing's primary phone.** Approved by the owner
+on 6 December 2026.
 
-This matters more than it looks. Call clicks from a Business Profile are a
-direct ranking signal, and a listing with no call button converts far worse than
-one with it — a buyer looking at a map block will simply tap the competitor who
-can be called.
+The listing currently has no phone number, so it shows no call button. That
+matters more than it looks: call clicks from a Business Profile are a direct
+ranking signal, and a buyer looking at a map block simply taps whichever
+competitor can be dialled. Every listing in the Okhla set can be. This one
+cannot.
 
-The standing rule is that the number must not appear openly **on the website**,
-and that rule stays. A Business Profile is a different thing: it is a directory
-listing where a buyer expects a phone number, and the number is already public
-on WhatsApp Business.
+**This does not change the website rule.** The number still never appears as
+visible text on any page — the site keeps using word-labelled controls ("Call
+us", "WhatsApp") over `tel:` links, exactly as before. A Business Profile is a
+different surface: it is a directory listing where a buyer expects a phone
+number, and the number is already public on WhatsApp Business.
 
-**Recommendation:** add `+91 98917 58552` to the listing. This is your call, not
-mine — if the answer is no, the listing will still improve from everything else
-here, but it will keep losing calls to listings that can be dialled.
+### How to add it
+
+1. Open https://business.google.com and sign in as the profile owner
+   (`amitkalra@jsstheprintzone.com` — the listing is owner-verified under that
+   account, so nothing needs re-verifying).
+2. Select **JSS The Print Zone**.
+3. **Edit profile** → **Contact** → **Phone**.
+4. Enter `+91 98917 58552` as the primary phone.
+5. **Save.**
+
+Google may send a one-time code to that number to confirm it. That is routine for
+a phone change and is not a re-verification of the listing.
+
+**Format it exactly as above**, with the country code. The same string must then
+be used on IndiaMART, JustDial and TradeIndia (§14). Citation matching is
+character-level: `+91 98917 58552` and `09891758552` are read as two different
+numbers, which weakens rather than strengthens the signal.
+
+### Optional, while you are in that screen
+
+GBP has no WhatsApp field, but the wa.me link can go in as an **appointment
+link** — `https://wa.me/919891758552`. Worth doing: this buyer base replies on
+WhatsApp far more readily than it calls, and it costs nothing. Leave Google's own
+Messages feature off unless someone will actually watch it; an unanswered
+Messages inbox is shown to buyers as a slow response time.
+
+### One open question for the website
+
+The site's `LocalBusiness` schema deliberately omits `telephone` —
+`src/content/company.ts` says not to reintroduce the number into structured
+data, which was the right call when the number was not public anywhere.
+
+Now that it is on the listing, adding `telephone` to the schema would make the
+site and the listing agree on all three parts of name, address and phone, which
+is the consistency check local ranking actually runs. Structured data is not
+visible text, so it would not put the number on a page.
+
+**Not done, because the standing instruction says otherwise and this is a
+judgement call the owner should make, not an inference from "yes" to a different
+question.** One line to change if the answer is yes.
 
 ---
 
@@ -642,7 +682,7 @@ about difficulty and an untested one about value.
 2. Add the eight secondary categories from §5, `Manufacturer` first
 3. Paste the description from §6 — the monocarton-led one
 4. Fix the name capitalisation, and add nothing else to the name
-5. Decide the phone question (§3)
+5. Add the phone number, `+91 98917 58552` (§3)
 6. Reply to all six reviews
 
 **This week**
