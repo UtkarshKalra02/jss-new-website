@@ -122,7 +122,7 @@ Business Profile editor while signed in as a manager.
 | Primary category | **Printing shop** ✓ *(Google's label; not "Print shop")* | **Packaging company** |
 | Total categories | **2** ✓ | **9** |
 | Business description | **already written** ✓ — see below | replace (§6) |
-| Phone number | **✓ DONE — `+91 98917 58552` submitted 6 Dec, pending review** | — |
+| Phone number | **✓ DONE — `+91 98912 58552` submitted 6 Dec, pending review** | resolve the site/listing mismatch (§3) |
 | Photos | **not zero** ✓ — logo, cover and several building shots, plus a 30-second video | 25+, and change the cover (§9) |
 | Products | none | 7 |
 | Services | none | 16 |
@@ -171,11 +171,12 @@ this is *not* the company's number: it is `9891**2**58552` against the correct
 `9891**7**58552`, one digit different. Google removed it, which is what it does
 with a number it cannot corroborate or finds unreachable.
 
-That is a warning about the number added today. Google corroborates a listing's
-phone against the business's own website, and this website deliberately never
-renders the number as text. If Google strips `+91 98917 58552` again in a few
-weeks, that is why — and the fix would be the `telephone` schema field discussed
-at the end of §3.
+The owner has since confirmed `98912 58552` is the correct number for the
+listing, and it has been restored — see §3. It remains true that Google
+corroborates a listing's phone against the business's own website, and this
+website carries a *different* number and never renders it as text. That is the
+most likely reason the number was stripped in the first place, and it will
+recur unless §3's mismatch is resolved.
 
 ### The competitive set, same 6 km radius
 
@@ -247,11 +248,48 @@ them and where they carry nearly as much weight.
 
 ## 3. The phone number — DONE
 
-**Added.** `+91 98917 58552` was entered as the primary phone on 6 December
-2026 and saved. Google showed "Your edit is pending — usually up to 10 minutes
-to be reviewed", with the number held as `098917 58552`. Confirm it has gone
-live, and see the warning in §1 about Google having stripped a previous number
-from this listing.
+**Added — and the number is `+91 98912 58552`, not the website's number.**
+
+Sequence on 6 December 2026. `+91 98917 58552` (the number in
+`src/content/company.ts`, used for the site's call and WhatsApp links) was
+entered first. Google accepted it but escalated the review from "up to 10
+minutes" to **"up to seven days"** — the behaviour it shows for a number it
+cannot corroborate.
+
+The owner then confirmed the listing's number should be **`+91 98912 58552`**,
+which is what Google had previously held and stripped. That was entered instead
+and saved, and the review window dropped straight back to **"up to 10 minutes"**.
+
+That drop is worth noting: Google already associates `98912 58552` with this
+business and is not scrutinising it, which is independent confirmation that it
+is the right number for the listing.
+
+### The two numbers now disagree, deliberately or not
+
+| Where | Number |
+|---|---|
+| Google Business Profile | `+91 98912 58552` |
+| This website — `company.ts`, call links, WhatsApp | `+91 98917 58552` |
+
+Both may well be real: a main office line and a WhatsApp line are a normal
+split. But **it needs a decision, because NAP consistency is the mechanism this
+whole document is trying to exploit.** Google corroborates a listing's phone
+against the business's website; two different numbers is the condition under
+which it strips the listing's one — which is very likely what happened to
+`98912 58552` the first time.
+
+Three options:
+
+1. **One number everywhere.** Change the site to `98912 58552` so the listing,
+   the site and all five directories agree. Strongest for ranking, and the
+   `telephone` schema field could then be added safely.
+2. **Keep both, and publish both.** Listing and schema carry `98912 58552` as
+   the business line; WhatsApp links keep `98917 58552`. Google sees the
+   listing's number on the site and corroborates it.
+3. **Leave as is.** The listing's number is likely to be stripped again.
+
+**Option 3 is what is in force until someone decides.** The directories in §14
+should not be touched until this is settled, or they will have to be redone.
 
 The listing currently has no phone number, so it shows no call button. That
 matters more than it looks: call clicks from a Business Profile are a direct
