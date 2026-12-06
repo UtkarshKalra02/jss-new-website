@@ -119,9 +119,9 @@ Business Profile editor while signed in as a manager.
 | Field | Current | Should be |
 |---|---|---|
 | Business name | `JSS the print zone` (lowercase) ✓ | `JSS The Print Zone` |
-| Primary category | **Printing shop** ✓ *(Google's label; not "Print shop")* | **Packaging company** |
-| Total categories | **2** ✓ | **9** |
-| Business description | **already written** ✓ — see below | replace (§6) |
+| Primary category | **✓ DONE — `Packaging company`, submitted 6 Dec** | — |
+| Total categories | **✓ DONE — 7, submitted 6 Dec** | add `Manufacturer` (§5) |
+| Business description | **✓ DONE — replaced 6 Dec, pending** | — |
 | Phone number | **✓ DONE — `+91 98912 58552` submitted 6 Dec, pending review** | resolve the site/listing mismatch (§3) |
 | Photos | **not zero** ✓ — logo, cover and several building shots, plus a 30-second video | 25+, and change the cover (§9) |
 | Products | none | 7 |
@@ -483,7 +483,29 @@ prompt for it.
 
 ## 5. Categories
 
-**Primary: `Packaging company`** (currently a secondary — promote it)
+**✓ DONE on 6 December 2026.** Submitted and pending Google's review (~10
+minutes). The seven categories now on the listing are:
+
+`Packaging company` **(primary)** · `Printing shop` · `Offset Printer` ·
+`Commercial printer` · `Packaging Supply Shop` · `Custom label printer` ·
+`Sticker Manufacturer`
+
+**Still to add: `Manufacturer`.** It could not be selected from the editor's
+autocomplete — typing "Manufacturer" returns a long alphabetical list of
+compound categories (Boiler Manufacturer, Brick Manufacturer, Car
+Manufacturer …) and the plain entry sits far down it. Add it by hand: type
+`Manufacturer`, scroll the suggestion list to the plain entry, and click it.
+Worth the minute — three of the four listings that currently rank for
+"monocarton manufacturer" hold this category.
+
+**Two of Google's India labels differ from the US ones** this document first
+used: the category is `Printing shop`, not "Print shop", and `Packaging Supply
+Shop`, not "Packaging supply store". The names above are what the editor
+actually offers.
+
+---
+
+**Primary: `Packaging company`** (was a secondary — promoted)
 
 This is the most consequential single edit in this document. The primary
 category decides which searches the listing is eligible for at all. "Print shop"
@@ -533,8 +555,9 @@ ranking it buys.
 
 ## 6. Business description (750 characters)
 
-Currently empty. Google's hard limit is 750 characters. The text below is 744 —
-paste it exactly; adding a word will truncate it.
+**✓ DONE on 6 December 2026.** The text below replaced the previous description
+and is pending review. Google's hard limit is 750 characters and this is 744, so
+adding a word will truncate it.
 
 > JSS The Print Zone is a monocarton and packaging manufacturer in Okhla
 > Phase-II, New Delhi, supplying custom printed boxes to FMCG, cosmetics,
